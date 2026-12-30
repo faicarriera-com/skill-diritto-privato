@@ -40,7 +40,7 @@ Scarica il repo come ZIP (pulsante **Code → Download ZIP**) e caricalo in *Imp
 
 ## Le altre skill di FaiCarriera
 - [Diritto costituzionale](https://github.com/faicarriera-com/skill-diritto-costituzionale)
-- Ragionamento logico-attitudinale: in arrivo
+- [Ragionamento logico](https://github.com/faicarriera-com/skill-ragionamento-logico)
 
 Trovi tutto su [github.com/faicarriera-com](https://github.com/faicarriera-com).
 

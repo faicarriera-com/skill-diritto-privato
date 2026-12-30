@@ -39,7 +39,10 @@ Scarica il repo come ZIP (pulsante **Code → Download ZIP**) e caricalo in *Imp
 > Studio per un concorso al Ministero. Oggi faccio nullità e annullabilità. Spiegamele in 10 minuti con gli articoli, poi fammi 5 quiz a risposta multipla, uno alla volta, con correzione.
 
 ## Le altre skill di FaiCarriera
-Diritto costituzionale e ragionamento logico-attitudinale sono in arrivo: trovi tutto su [github.com/faicarriera-com](https://github.com/faicarriera-com).
+- [Diritto costituzionale](https://github.com/faicarriera-com/skill-diritto-costituzionale)
+- Ragionamento logico-attitudinale: in arrivo
+
+Trovi tutto su [github.com/faicarriera-com](https://github.com/faicarriera-com).
 
 Su [faicarriera.com](https://faicarriera.com/?utm_source=github&utm_medium=referral&utm_campaign=skill-diritto-privato) trovi i bandi di concorso aggiornati, i quiz e il tutor AI completo.
 

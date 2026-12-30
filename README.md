@@ -44,7 +44,11 @@ Scarica il repo come ZIP (pulsante **Code → Download ZIP**) e caricalo in *Imp
 - [Enti locali (TUEL)](https://github.com/faicarriera-com/skill-enti-locali)
 - [Pubblico impiego](https://github.com/faicarriera-com/skill-pubblico-impiego)
 - [Anticorruzione e trasparenza](https://github.com/faicarriera-com/skill-anticorruzione-trasparenza)
+- [Informatica](https://github.com/faicarriera-com/skill-informatica-concorsi)
+- [Inglese](https://github.com/faicarriera-com/skill-inglese-concorsi)
 - [Ragionamento logico](https://github.com/faicarriera-com/skill-ragionamento-logico)
+
+Scadenze dei concorsi nel tuo calendario: [calendario-concorsi](https://github.com/faicarriera-com/calendario-concorsi).
 
 Trovi tutto su [github.com/faicarriera-com](https://github.com/faicarriera-com).
 
